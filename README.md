@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/assets/hero-dark.svg?v=1">
-  <source media="(prefers-color-scheme: light)" srcset="profile/assets/hero-dark.svg?v=1">
-  <img alt="Md. Tahmidul Alam Ahad — Backend Developer, CEO of Arohan, Co-Founder and CMO of Tectonic" src="profile/assets/hero-dark.svg?v=1" width="900">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/assets/hero-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="profile/assets/hero-dark.svg?v=2">
+  <img alt="Md. Tahmidul Alam Ahad — Backend Developer, CEO of Arohan, Co-Founder and CMO of Tectonic" src="profile/assets/hero-dark.svg?v=2" width="900">
 </picture>
 
 <picture>
